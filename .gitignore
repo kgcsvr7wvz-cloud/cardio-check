@@ -1,0 +1,6 @@
+# 로컬 개발용 (저장소에 올리지 않음)
+tests/
+tools/
+screenshots/
+__pycache__/
+.DS_Store
